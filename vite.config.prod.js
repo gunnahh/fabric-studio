@@ -7,7 +7,7 @@ import { analyzer } from 'vite-bundle-analyzer'
  * Сборка библиотеки выполняется в dist.
  */
 export default defineConfig({
-  base: './',
+  base: '/',
 
   build: {
     target: 'es2022',
@@ -23,8 +23,9 @@ export default defineConfig({
     },
 
     rollupOptions: {
-      // внешние зависимости – не бандлить их
-      external: ['fabric', 'jspdf', 'jsondiffpatch', 'jsondiffpatch/with-text-diffs']
+      input: {
+        main: path.resolve(__dirname, 'src/demo/index.html')
+      }
     },
 
     outDir: 'dist',
