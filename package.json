@@ -16,7 +16,7 @@
     "dev:e2e": "vite --config vite.config.dev.js --host 127.0.0.1 --port 4173",
     "dev:build": "vite build --watch --mode development --config vite.config.dev.js",
     "prebuild": "npm install",
-    "build": "vite build --config vite.config.vercel.js",
+    "build": "vite build src/demo --outDir dist --base ./",
     "build:docs": "vite build --config vite.config.docs.js",
     "preview": "vite preview",
     "lint": "eslint \"src/**/*.{js,ts}\" \"e2e/**/*.{js,ts}\" \"specs/**/*.{js,ts}\"",
